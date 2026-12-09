@@ -1,3 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Edição de Professor</title>
+    <link rel="stylesheet" href="http://localhost/escolinha.com.br/style.css?v=4">
+</head>
+
+
 <?php
 require_once "conexao.php";
 require_once "functions.php";
